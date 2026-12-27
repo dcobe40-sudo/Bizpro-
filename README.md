@@ -1,4 +1,4 @@
-# Tomalask
+# cobesudo
 
 Cửa hàng thời trang được xây dựng bằng React và Vite.
 
